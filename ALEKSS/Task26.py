@@ -7,5 +7,5 @@ elif grade>=70:
     print("your grade is C")
 elif grade>=60:
     print("your grade is D")
-elif grade<60:
+elif grade>60:
     print("you failed")
