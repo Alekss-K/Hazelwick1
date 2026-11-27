@@ -1,6 +1,11 @@
 days = int(input("How many days?"))
 
-for i in range (days):
-    temp = input("Enter tempereture: ")
+total = 0
 
-temp = temp%days
+for i in range (days):
+    temp = float(input("Enter tempereture: "))
+    total=temp
+
+average = total/days
+
+print("average tempreture:", average)
